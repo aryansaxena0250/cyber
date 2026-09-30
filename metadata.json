@@ -1,0 +1,6 @@
+{
+  "name": "ScamShield: AI Against Digital Scams",
+  "description": "ScamShield helps people recognize digital scams before the scam costs them money.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
